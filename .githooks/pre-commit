@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+cd "$(git rev-parse --show-toplevel)"
+export PATH="$HOME/.bun/bin:$PATH"
+exec "${BUN_BIN:-bun}" test --bail ./tests

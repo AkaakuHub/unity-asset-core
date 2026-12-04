@@ -1,0 +1,89 @@
+{
+    "name": "@akaakuhub/unity-asset-core",
+    "version": "0.2.8",
+    "description": "A high-performance, lightweight pure JavaScript Unity assets and bundle parser/extractor.",
+    "main": "index.js",
+    "type": "module",
+    "scripts": {
+        "build:wasm:fpng": "bash wasm/fpng/build.sh",
+        "build:wasm:lz4": "bash wasm/lz4-wasm/build.sh",
+        "build:wasm:lzma": "bash wasm/lzma/build.sh",
+        "build:wasm:texture-codec": "bash wasm/texture-codec/build-decoder.sh && bash wasm/texture-codec/build-encoder.sh",
+        "test": "bun test"
+    },
+    "types": "./index.d.ts",
+    "exports": {
+        ".": {
+            "types": "./index.d.ts",
+            "import": "./index.js"
+        },
+        "./runtime/decode": {
+            "types": "./runtime/decode.d.ts",
+            "import": "./runtime/decode.js"
+        },
+        "./runtime/animation": {
+            "types": "./runtime/animation.d.ts",
+            "import": "./runtime/animation.js"
+        },
+        "./runtime/builtin-mesh": {
+            "types": "./runtime/unityBuiltinMesh.d.ts",
+            "import": "./runtime/unityBuiltinMesh.js"
+        },
+        "./runtime/encode": {
+            "types": "./runtime/encode.d.ts",
+            "import": "./runtime/encode.js"
+        },
+        "./runtime/artifact": {
+            "types": "./runtime/artifact.d.ts",
+            "import": "./runtime/artifact.js"
+        },
+        "./runtime/texture-png": {
+            "types": "./runtime/texture-png.d.ts",
+            "import": "./runtime/encodeUnityRuntimeTexturePng.js"
+        },
+        "./exporters/*": "./exporters/*",
+        "./runtime/humanoid-body-parts": {
+            "types": "./runtime/unityCompiledHumanBodyParts.d.ts",
+            "import": "./runtime/unityCompiledHumanBodyParts.js"
+        },
+        "./runtime/shader-programs": {
+            "types": "./runtime/decodeUnityCompiledShaderPrograms.d.ts",
+            "import": "./runtime/decodeUnityCompiledShaderPrograms.js"
+        }
+    },
+    "files": [
+        "index.js",
+        "index.d.ts",
+        "parseUnityFile.js",
+        "assetDocument.js",
+        "assetManager.js",
+        "core",
+        "decoders",
+        "exporters",
+        "fsb5",
+        "runtime",
+        "unityfs",
+        "vendor",
+        "wasm",
+        "README.md",
+        "LICENSE"
+    ],
+    "keywords": [
+        "unity",
+        "unityfs",
+        "assetbundle",
+        "extractor",
+        "parser",
+        "web"
+    ],
+    "author": "AkaakuHub",
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/AkaakuHub/unity-asset-core.git"
+    },
+    "bugs": {
+        "url": "https://github.com/AkaakuHub/unity-asset-core/issues"
+    },
+    "homepage": "https://github.com/AkaakuHub/unity-asset-core#readme"
+}

@@ -1,0 +1,43 @@
+export const unity2022BuiltinQuadRuntimeMesh = {
+    id: 'unity default resources:10210',
+    sourceName: 'Library/unity default resources',
+    pathId: '10210',
+    name: 'Quad',
+    indexFormat: 'UInt16',
+    positions: new Float32Array([
+        -0.5, -0.5, -3.0616168005906746e-17,
+        0.5, -0.5, -3.0616168005906746e-17,
+        -0.5, 0.5, 3.0616168005906746e-17,
+        0.5, 0.5, 3.0616168005906746e-17,
+    ]),
+    normals: new Float32Array([
+        0, 0, -1,
+        0, 0, -1,
+        0, 0, -1,
+        0, 0, -1,
+    ]),
+    tangents: new Float32Array([
+        1, 0, 0, -1,
+        1, 0, 0, -1,
+        1, 0, 0, -1,
+        1, 0, 0, -1,
+    ]),
+    uv0: new Float32Array([0, 0, 1, 0, 0, 1, 1, 1]),
+    uv1: new Float32Array(),
+    uv2: new Float32Array(),
+    uv3: new Float32Array(),
+    uv4: new Float32Array(),
+    uv5: new Float32Array(),
+    uv6: new Float32Array(),
+    uv7: new Float32Array(),
+    colors: new Float32Array(),
+    subMeshes: [
+        { topology: 'triangles', indices: new Uint32Array([0, 3, 1, 3, 0, 2]) },
+    ],
+    bounds: {
+        center: [0, 0, 0],
+        extents: [0.5, 0.5, 3.0616168005906746e-17],
+    },
+    skin: { kind: 'none' },
+    blendShapes: [],
+}
